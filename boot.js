@@ -39,5 +39,5 @@
   document.documentElement.setAttribute('data-theme', scheme);
   document.documentElement.style.colorScheme = scheme;
   var theme = document.querySelector('meta[name="theme-color"]');
-  if (theme) theme.setAttribute('content', dark ? '#05060A' : '#F7F8F5');
+  if (theme) theme.setAttribute('content', dark ? '#090A09' : '#EEF0EA');
 })();

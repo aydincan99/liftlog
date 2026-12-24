@@ -8,8 +8,8 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
-  "background_color": "#F7F8F5",
-  "theme_color": "#F7F8F5",
+  "background_color": "#EEF0EA",
+  "theme_color": "#EEF0EA",
   "lang": "tr",
   "categories": ["health", "fitness", "lifestyle"],
   "icons": [
