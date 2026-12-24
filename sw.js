@@ -1,4 +1,4 @@
-const CACHE = 'aflift-v103';
+const CACHE = 'aflift-v104';
 
 const PRECACHE = ['./', './index.html', './app.js', './boot.js', './manifest.json', './icon.png'];
 
@@ -42,10 +42,12 @@ self.addEventListener('fetch', (event) => {
         }
         return res;
       })
-      .catch(() =>
-        caches
-          .match(req)
-          .then((hit) => hit || caches.match('./') || caches.match('./index.html')),
-      ),
+      .catch(async () => {
+        const hit = (await caches.match(req)) || (await caches.match(req, { ignoreSearch: true }));
+        if (hit) return hit;
+        // The page itself is the only thing the home page can stand in for.
+        const page = req.mode === 'navigate' && ((await caches.match('./')) || (await caches.match('./index.html')));
+        return page || Response.error();
+      }),
   );
 });
