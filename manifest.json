@@ -21,19 +21,19 @@
   ],
   "icons": [
     {
-      "src": "icon.png?v=108",
+      "src": "icon.png?v=109",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon.png?v=108",
+      "src": "icon.png?v=109",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "apple-touch-icon.png?v=108",
+      "src": "apple-touch-icon.png?v=109",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
