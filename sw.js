@@ -1,4 +1,4 @@
-const CACHE = 'aflift-v121';
+const CACHE = 'aflift-v122';
 
 const PRECACHE = ['./', './index.html', './app.js', './boot.js', './manifest.json', './icon.png', './fonts/afdisplay-latin.woff2', './fonts/afdisplay-latin-ext.woff2'];
 
